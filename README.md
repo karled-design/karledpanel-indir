@@ -1,0 +1,16 @@
+# KARLED Panel
+
+KARLED ışık ve motor cihazlarınızı bilgisayardan yöneten panel (Windows).
+
+**İndir:** [KarledPanel_Windows_Setup.zip](https://github.com/karled-design/karledpanel-indir/releases/latest/download/KarledPanel_Windows_Setup.zip)
+
+## Kurulum
+1. Yukarıdaki bağlantıdan dosyayı indirin.
+2. Zip'i açın ve içindeki **KarledPanel_Setup_v…** dosyasını çalıştırın.
+3. Windows "bilinmeyen yayımcı" derse «Ek bilgi» → «Yine de çalıştır»'a basın.
+
+## Telefonda kullanım
+Paneldeki «Telefon» karekodunu okutun. Her seferinde okutmamak için iPhone'da Safari'de Paylaş → «Ana Ekrana Ekle»,
+Android'de Chrome menüsü → «Ana ekrana ekle». Simge yalnız telefon panelle aynı Wi‑Fi'dayken açılır.
+
+Cihazı ilk kez kurmak için Android uygulaması: [KARLED Kur](https://github.com/karled-design/karled-kur-indir).
