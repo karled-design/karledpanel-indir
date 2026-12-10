@@ -13,4 +13,6 @@ KARLED ışık ve motor cihazlarınızı bilgisayardan yöneten panel (Windows).
 Paneldeki «Telefon» karekodunu okutun. Her seferinde okutmamak için iPhone'da Safari'de Paylaş → «Ana Ekrana Ekle»,
 Android'de Chrome menüsü → «Ana ekrana ekle». Simge yalnız telefon panelle aynı Wi‑Fi'dayken açılır.
 
-Cihazı ilk kez kurmak için Android uygulaması: [KARLED Kur](https://github.com/karled-design/karled-kur-indir).
+## Cihazı ilk kez kurmak
+- **Android:** [KARLED Kur](https://github.com/karled-design/karled-kur-indir) uygulaması.
+- **iPhone (uygulama gerekmez):** Kamera ile cihaz etiketindeki 1. karekodu okutun, «Katıl»a dokunun; cihaz sayfası kendiliğinden açılır. Pencereyi kapatırken iPhone «internet yok» derse bağlı kalmayı seçin; sayfa açılmazsa 2. karekodu okutun.
