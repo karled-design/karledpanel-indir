@@ -4,6 +4,8 @@ KARLED ışık ve motor cihazlarınızı bilgisayardan yöneten panel (Windows).
 
 **İndir:** [KarledPanel_Windows_Setup.zip](https://github.com/karled-design/karledpanel-indir/releases/latest/download/KarledPanel_Windows_Setup.zip)
 
+**Kullanma kılavuzu (PDF):** [KARLED_Kullanim_Kilavuzu.pdf](https://github.com/karled-design/karledpanel-indir/raw/main/KARLED_Kullanim_Kilavuzu.pdf)
+
 ## Kurulum
 1. Yukarıdaki bağlantıdan dosyayı indirin.
 2. Zip'i açın ve içindeki **KarledPanel_Setup_v…** dosyasını çalıştırın.
