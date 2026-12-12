@@ -17,4 +17,4 @@ Android'de Chrome menüsü → «Ana ekrana ekle». Simge yalnız telefon panell
 
 ## Cihazı ilk kez kurmak
 - **Android:** [KARLED Kur](https://github.com/karled-design/karled-kur-indir) uygulaması.
-- **iPhone (uygulama gerekmez):** Kamera ile cihaz etiketindeki 1. karekodu okutun, «Katıl»a dokunun; cihaz sayfası kendiliğinden açılır. Pencereyi kapatırken iPhone «internet yok» derse bağlı kalmayı seçin; sayfa açılmazsa 2. karekodu okutun.
+- **iPhone (uygulama gerekmez):** Kamera ile cihaz etiketindeki 1. karekodu okutun, «Katıl»a dokunun; cihaz sayfası kendiliğinden açılır. Pencereyi kapatırken iPhone «internet yok» derse bağlı kalmayı seçin; sayfa açılmazsa 2. karekodu okutun. Yol gösteren sayfa (Safari'de ana ekrana eklenir, cihazın ağında da açılır): [KARLED Kur iPhone](https://karled-design.github.io/karled-kur-indir/)
