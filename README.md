@@ -8,7 +8,7 @@ KARLED ışık ve motor cihazlarınızı bilgisayardan yöneten panel (Windows v
 
 **Kullanma kılavuzu (PDF):** [KARLED_Kullanim_Kilavuzu.pdf](https://github.com/karled-design/karledpanel-indir/raw/main/KARLED_Kullanim_Kilavuzu.pdf)
 
-**Rehber kitabı (PDF):** [KARLED_Rehber_Kitabi.pdf](https://github.com/karled-design/karledpanel-indir/raw/main/KARLED_Rehber_Kitabi.pdf) — baştaki «Ne yapmak istiyorsunuz?» listesinden işinize dokunun.
+**Rehber kitabı (PDF):** [KARLED_Rehber_Kitabi.pdf](https://github.com/karled-design/karledpanel-indir/raw/main/KARLED_Rehber_Kitabi.pdf) — sistemin tamamı, Windows/Mac/Android/iPhone için ne yapılacağı ve baştan sona senaryolar; baştaki listeden işinize dokunun.
 
 ## Kurulum (Windows)
 1. Yukarıdaki bağlantıdan dosyayı indirin.
