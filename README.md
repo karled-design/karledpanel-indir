@@ -1,15 +1,23 @@
 # KARLED Panel
 
-KARLED ışık ve motor cihazlarınızı bilgisayardan yöneten panel (Windows).
+KARLED ışık ve motor cihazlarınızı bilgisayardan yöneten panel (Windows ve Mac).
 
-**İndir:** [KarledPanel_Windows_Setup.zip](https://github.com/karled-design/karledpanel-indir/releases/latest/download/KarledPanel_Windows_Setup.zip)
+**İndir (Windows):** [KarledPanel_Windows_Setup.zip](https://github.com/karled-design/karledpanel-indir/releases/latest/download/KarledPanel_Windows_Setup.zip)
+
+**İndir (Mac):** [KarledPanel_Mac.zip](https://github.com/karled-design/karledpanel-indir/releases/latest/download/KarledPanel_Mac.zip)
 
 **Kullanma kılavuzu (PDF):** [KARLED_Kullanim_Kilavuzu.pdf](https://github.com/karled-design/karledpanel-indir/raw/main/KARLED_Kullanim_Kilavuzu.pdf)
 
-## Kurulum
+**Rehber kitabı (PDF):** [KARLED_Rehber_Kitabi.pdf](https://github.com/karled-design/karledpanel-indir/raw/main/KARLED_Rehber_Kitabi.pdf) — baştaki «Ne yapmak istiyorsunuz?» listesinden işinize dokunun.
+
+## Kurulum (Windows)
 1. Yukarıdaki bağlantıdan dosyayı indirin.
 2. Zip'i açın ve içindeki **KarledPanel_Setup_v…** dosyasını çalıştırın.
 3. Windows "bilinmeyen yayımcı" derse «Ek bilgi» → «Yine de çalıştır»'a basın.
+
+## Kurulum (Mac)
+1. Mac dosyasını indirip açın; KarledPanel uygulamasını Uygulamalar klasörüne sürükleyip açın.
+2. macOS ilk açılışta uygulamanın açılamadığını söylerse: Sistem Ayarları → Gizlilik ve Güvenlik → en altta «Yine de Aç».
 
 ## Telefonda kullanım
 Paneldeki «Telefon» karekodunu okutun. Her seferinde okutmamak için iPhone'da Safari'de Paylaş → «Ana Ekrana Ekle»,
